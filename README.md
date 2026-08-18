@@ -1,5 +1,3 @@
-═══════════════════════════════════════════════════════════════════════════════
-
 ⚽ QUALJOGADOR
 
 Descubra qual jogador de futebol combina com o seu estilo de jogo.
@@ -90,24 +88,24 @@ GitHub Pages
 A aplicação segue uma estrutura modular para facilitar manutenção, escalabilidade e reutilização de componentes.
 
 Usuário
-  │
-  ▼
+│
+▼
 Telas (Screens)
-  │
-  ▼
+│
+▼
 Componentes Reutilizáveis
-  │
-  ▼
+│
+▼
 Lógica de Negócio
-  │
-  ├─ Processamento das Respostas
-  ├─ Cálculo de Pontuação
-  └─ Identificação do Jogador
-  │
-  ▼
+│
+├─ Processamento das Respostas
+├─ Cálculo de Pontuação
+└─ Identificação do Jogador
+│
+▼
 Exibição do Resultado
-  │
-  ▼
+│
+▼
 Perfil do Jogador
 
 ═══════════════════════════════════════════════════════════════════════════════
